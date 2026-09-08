@@ -3,7 +3,7 @@
 export const offer = {
   priceLabel: '$12.99',
   accessPeriod: 'Lifetime access',
-  purchaseTerms: 'Pay $12.99 once upfront for lifetime access to Jack of All. No recurring subscription.',
+  purchaseTerms: 'Lifetime access is available exclusively through this limited-time prepaid offer. Pay $12.99 once upfront. No recurring subscription. The offer is limited-time; your access is lifetime.',
   checkoutUrl: '',
   provider: 'generic' as 'generic' | 'stripe',
 };
