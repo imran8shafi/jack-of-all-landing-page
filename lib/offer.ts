@@ -1,0 +1,20 @@
+// Populate with the owner's approved offer and hosted payment link.
+// The payment provider must verify payment and deliver app access.
+export const offer = {
+  priceLabel: '',
+  accessPeriod: '',
+  purchaseTerms: '',
+  checkoutUrl: '',
+  provider: 'generic' as 'generic' | 'stripe',
+};
+export function validCheckoutUrl(value: string) {
+  try { const url = new URL(value); return url.protocol === 'https:' && !url.username && !url.password; }
+  catch { return false; }
+}
+export const checkoutReady = Boolean(offer.priceLabel && offer.accessPeriod && offer.purchaseTerms && validCheckoutUrl(offer.checkoutUrl));
+export function buildCheckoutUrl(email: string) {
+  if (!checkoutReady) throw new Error('Checkout is not configured');
+  const url = new URL(offer.checkoutUrl);
+  if (offer.provider === 'stripe') url.searchParams.set('prefilled_email', email);
+  return url.toString();
+}
