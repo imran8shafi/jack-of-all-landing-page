@@ -1,9 +1,9 @@
 // Populate with the owner's approved offer and hosted payment link.
 // The payment provider must verify payment and deliver app access.
 export const offer = {
-  priceLabel: '',
-  accessPeriod: '',
-  purchaseTerms: '',
+  priceLabel: '$12.99',
+  accessPeriod: 'Lifetime access',
+  purchaseTerms: 'Pay $12.99 once upfront for lifetime access to Jack of All. No recurring subscription.',
   checkoutUrl: '',
   provider: 'generic' as 'generic' | 'stripe',
 };
