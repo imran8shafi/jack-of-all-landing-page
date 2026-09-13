@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import './globals.css';
 export const metadata: Metadata = {
   title: 'Jack of All — Less scrolling. More becoming.',
@@ -6,5 +7,5 @@ export const metadata: Metadata = {
   icons: { icon: '/favicon.svg' },
 };
 export default function RootLayout({ children }: Readonly<{children: React.ReactNode}>) {
-  return <html lang="en" className="dark"><body>{children}</body></html>;
+  return <html lang="en" className="dark"><body>{children}<SpeedInsights /></body></html>;
 }
