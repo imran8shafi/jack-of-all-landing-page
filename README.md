@@ -41,3 +41,16 @@ Lifetime access is exclusive to the limited-time prepaid offer. No end date has 
 This repository contains the landing page only. The separate mobile app is not included. Dependencies, build output, local environment files, and generated TypeScript cache files are excluded from Git.
 
 The private website preview is available at https://jack-of-all-start.fdsenior6.chatgpt.site/.
+
+## Vercel deployment
+
+Import this repository into Vercel. The committed `vercel.json` sets the framework to Other, runs `npm run build`, and publishes `dist/client`. With Vercel's `VERCEL=1` build environment, Vinext exports static HTML and skips the Cloudflare-only plugins. This gives Vercel an `index.html` to serve at `/`.
+
+To verify this build locally in PowerShell:
+
+```powershell
+$env:VERCEL="1"
+npm run build
+```
+
+The default build without `VERCEL=1` retains the existing Sites/Cloudflare output.
