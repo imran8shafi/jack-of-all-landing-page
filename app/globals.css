@@ -14,3 +14,5 @@
 .price-frequency{font-size:1rem;letter-spacing:0;color:#aab59a;font-weight:400}.hero-actions .cta{white-space:normal;text-align:left;height:auto;min-height:56px;padding-block:14px}.hero-actions{flex-wrap:wrap}
 
 .limited-offer{font-size:.75rem;font-weight:700;letter-spacing:1.1px;color:var(--lime);margin:0 0 14px}.offer-label{flex-wrap:wrap}.mobile-bar>span{font-size:.8125rem}
+
+.checkout-benefits h3{font-size:1rem;font-weight:600;margin:0 0 16px}.checkout-benefits ul{list-style:none;margin:0;padding:0;display:grid;gap:14px}.checkout-benefits li{display:flex;align-items:flex-start;gap:11px;font-size:.9375rem;line-height:1.6;color:#d7ddcb}.checkout-benefits li svg{flex-shrink:0;margin-top:3px;color:var(--lime)}.checkout-offer-note{font-size:.8125rem;line-height:1.6;color:#aab79b;margin:2px 0 0}
