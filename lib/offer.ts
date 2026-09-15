@@ -4,7 +4,7 @@ export const offer = {
   priceLabel: '$12.99',
   accessPeriod: 'Lifetime access',
   purchaseTerms: 'Lifetime access is available exclusively through this limited-time prepaid offer. Pay $12.99 once upfront. No recurring subscription. The offer is limited-time; your access is lifetime.',
-  checkoutUrl: 'https://wise.com/pay/business/imranshafi?utm_source=open_link',
+  checkoutUrl: 'https://wise.com/pay/r/ElIANzL4vhTpKcw',
   provider: 'generic' as 'generic' | 'stripe',
 };
 export function validCheckoutUrl(value: string) {
